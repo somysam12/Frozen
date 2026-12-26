@@ -1,0 +1,8 @@
+# Large prebuilt static libraries (>50MB)
+app/src/main/jni/prebuilt/fuck/libpubg.a
+app/src/main/jni/SDK/prebuilt/ARMP_PUBGM_ShadowTrackerExtra_functions.a
+
+# Build outputs
+app/build/
+.gradle/
+*.apk
